@@ -11,9 +11,9 @@ number to add a point, flick up or down to move the score, hold a team name to r
 
 | | |
 | --- | --- |
-| Version | 1.5 (versionCode 6) |
+| Version | 1.6 (versionCode 7) |
 | Size | 91,527 bytes |
-| SHA-256 | `25d570c283a7349ca5b5c04216d19cafadd27fc8609f3572ec0f24895682f1e1` |
+| SHA-256 | `91794188758483f87f94a73b824aded37e89a5e9b8aeda8829001d27c503b259` |
 | Requires | Android 5.0 (API 21) or newer |
 | Permissions | `INTERNET`, used only when you open a scoring link |
 | Package | `com.kevin.score` |
@@ -60,10 +60,13 @@ With a computer and Android platform-tools instead:
 - **Rename a team:** press and hold the name for about a second. It dims while you hold, then the
   rename dialog opens; let go early and nothing happens. Names are limited to 16 characters, and
   clearing the name restores `HOME` / `AWAY`.
-- Scores run `00`–`999` per side. A tournament race only needs two digits, but the point games it
-  supports — 14.1 and 15-ball rotation — are played to 75, 100 or 150. Names and scores survive
-  rotating the phone, and the screen is kept awake **and at full brightness** while the app is open:
-  a pool room is dim, and a scoreboard that sleeps mid-match is useless.
+- Scores run `-99`–`999` per side. Below zero the display keeps its two digits and gains a minus
+  sign (`-05`, `-99`), so a penalty or a handicap can be tallied too; **−** stops at `-99` and
+  **+** at `999`, and **Reset** returns a side to `00`. A tournament race only needs two digits,
+  but the point games it supports — 14.1 and 15-ball rotation — are played to 75, 100 or 150.
+  Names and scores survive rotating the phone, and the screen is kept awake **and at full
+  brightness** while the app is open: a pool room is dim, and a scoreboard that sleeps mid-match
+  is useless.
 - The first time you open it, a line at the bottom names the three gestures that are otherwise
   invisible. It goes away for good once you have scored something.
 
