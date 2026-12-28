@@ -11,9 +11,9 @@ number to add a point, flick up or down to move the score, hold a team name to r
 
 | | |
 | --- | --- |
-| Version | 1.6 (versionCode 7) |
+| Version | 1.7 (versionCode 8) |
 | Size | 91,527 bytes |
-| SHA-256 | `91794188758483f87f94a73b824aded37e89a5e9b8aeda8829001d27c503b259` |
+| SHA-256 | `9025fcfb45982ac7170e8e3ba5def2820fe9dbaf2abcbe4bbfa33d15d6f5a35d` |
 | Requires | Android 5.0 (API 21) or newer |
 | Permissions | `INTERNET`, used only when you open a scoring link |
 | Package | `com.kevin.score` |
